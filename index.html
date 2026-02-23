@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenClaw Pro — Agent Setup Made Easy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #0a0a0a;
+      color: #fff;
+      line-height: 1.6;
+    }
+    .hero {
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+      background: linear-gradient(90deg, #00d4ff, #7c3aed, #f472b6);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      color: #a0a0b0;
+      max-width: 700px;
+      margin: 0 auto 40px;
+    }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 32px;
+      background: linear-gradient(90deg, #00d4ff, #7c3aed);
+      border: none;
+      border-radius: 12px;
+      color: white;
+      font-size: 1.2rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(124, 58, 237, 0.4);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .card {
+      background: #161623;
+      border: 1px solid #2a2a3a;
+      border-radius: 16px;
+      padding: 30px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .card:hover {
+      border-color: #00d4ff;
+      transform: translateY(-4px);
+    }
+    .card h3 {
+      color: #00d4ff;
+      margin-bottom: 15px;
+      font-size: 1.5rem;
+    }
+    .features {
+      padding: 60px 20px;
+      background: #0f0f16;
+      text-align: center;
+    }
+    .features h2 {
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .feature {
+      padding: 20px;
+    }
+    .feature-icon {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+    .footer {
+      text-align: center;
+      padding: 40px 20px;
+      border-top: 1px solid #2a2a3a;
+      color: #606070;
+    }
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <h1>OpenClaw Pro</h1>
+    <p>Stop wrestling with setup. We configure your OpenClaw agent — ready to work in minutes.</p>
+    <button class="cta">
+      🚀 Start Your Setup →
+    </button>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <h3>🔧 Self-Serve Kit</h3>
+      <p>Step-by-step docs, troubleshooting guides, and pre-built configs. Perfect for tinkerers.</p>
+      <p style="margin-top: 15px; color: #00d4ff;">$29/mo</p>
+    </div>
+    <div class="card">
+      <h3>🎯 Pro Setup</h3>
+      <p>We install, configure, and train your agent. You get 2 hours of 1:1 support + recorded walkthroughs.</p>
+      <p style="margin-top: 15px; color: #7c3aed;">$199 one-time</p>
+    </div>
+    <div class="card">
+      <h3>🏢 Agency Plan</h3>
+      <p>White-label our setup service for your clients. Bulk pricing, custom onboarding, dedicated support.</p>
+      <p style="margin-top: 15px; color: #f472b6;">Custom pricing</p>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2>Why OpenClaw Pro?</h2>
+    <div class="features-grid">
+      <div class="feature">
+        <div class="feature-icon">⚡</div>
+        <h4>Fast Setup</h4>
+        <p>Most clients live in under 2 hours</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🎓</div>
+        <h4>Custom Training</h4>
+        <p>Your agent learns your exact workflow</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🛡️</div>
+        <h4>Security Review</h4>
+        <p>We audit for exposed keys & APIs</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🛠️</div>
+        <h4>Ongoing Support</h4>
+        <p>Update troubleshooting & maintenance</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>OpenClaw Pro — Agent Setup Made Easy</p>
+    <p>hello@openclaw.pro | @openclaw_pro</p>
+  </footer>
+</body>
+</html>
